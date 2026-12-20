@@ -1,0 +1,9 @@
+:HL["/blog/_next/static/chunks/24knazqmh-7ev.css","style"]
+:HL["/blog/_next/static/media/03a69b5353c13e3e-s.p.0q1groo9c9r0z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/blog/_next/static/media/53897e768d329f66-s.p.3t6q91iet4nsy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/blog/_next/static/media/57d2170cc9cecf3e-s.p.3v5wo4ed3zwa0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/blog/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/blog/_next/static/media/8e4ef4a64a829ad5-s.p.3jhc56h4q_jmd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"slug","t":"d","k":"apa-itu-docker","s":["category","llms-index.txt","llms.txt","minisearch-feature"]},"h":64,"c":"$Q2"}]]
+0:{"b":"wXOCuixy62ft-bzFY0HAK","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

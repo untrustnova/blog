@@ -1,0 +1,27 @@
+# Novarsity Blog
+
+> A very small community of web developers, try to making something fun and useful on our project. One of the Branch of our main business, Novarsity.
+
+Base URL: https://untrustnova.github.io/blog/
+
+Summary index: [llms-index.txt](https://untrustnova.github.io/blog/llms-index.txt)
+
+## Category
+
+- [cybersecurity](category/cybersecurity/file.md): 1 Article ([HTML](https://untrustnova.github.io/blog/category/cybersecurity))
+- [devops](category/devops/file.md): 1 Article ([HTML](https://untrustnova.github.io/blog/category/devops))
+
+## Posts
+
+- [Apa Itu Dirty Wrap? CVE Linux yang Bikin User Biasa Jadi Root](apa-itu-dirty-wrap-cve-linux-yang-bikin-user-biasa-jadi-root/file.md): Kenalan sama Dirty Wrap (CVE-2026-145930): bug kTLS di kernel Linux sejak 2018 yang bisa bikin akun biasa naik jadi root, bahkan kabur dari container. Plus cara cek dan patch-nya. ([HTML](https://untrustnova.github.io/blog/apa-itu-dirty-wrap-cve-linux-yang-bikin-user-biasa-jadi-root))
+- [Apa Itu Docker? Kapan dan Emang Harus Pakai Docker?](apa-itu-docker/file.md): Kenalan sama Docker dari nol: apa itu container, kenapa banyak banget yang pakai, kapan kamu butuh, plus cara install dan perintah dasarnya. ([HTML](https://untrustnova.github.io/blog/apa-itu-docker))
+
+## Optional
+
+- [Homepage](https://untrustnova.github.io)
+- [Nova.js](https://github.com/untrustnova/nova)
+- [Rusters](https://github.com/untrustnova/rusters-core)
+- [Universys](https://github.com/untrustnova/universys)
+- [Github](https://github.com/untrustnova)
+- [Instagram](https://instagram.com/untrustnova)
+- [Tsukuru Engine](https://github.com/ernestoyoofi/tsukuru): Static page generator used to build this site (@ernestoyoofi/tsukuru).
